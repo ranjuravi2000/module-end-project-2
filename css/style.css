@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+
+.container {
+    min-height: 100vh;
+}
+
+
+h2 {
+    letter-spacing: 1px;
+    color: olivedrab;
+    font-weight: 900;
+    font-size: 2em;
+}
+h3{
+    color: brown;
+    font-weight: 700;
+    font-size: 2em;
+}
+.text-green{
+    color: olivedrab;;
+}
+.btn-green{
+    background-color: olivedrab;;
+}
+.btn-green:hover {
+    background-color:darkred; 
+    transform: scale(1.05);      
+    transition: 0.3s ease;
+    color: white;
+}
+form {
+    border-radius: 15px;
+}
+
+
+.form-control:focus {
+    border-color:rgb(65, 216, 148);
+    box-shadow: 0 0 5px rgba(144, 209, 145, 0.5);
+}
+
+
+
+form {
+    transition: 0.3s ease;
+}
+
+
+.error {
+    color: red;
+    font-size: 12px;
+}
+
+
+.password-box span {
+    cursor: pointer;
+}
+
+/*---------- Navbar ----------------*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgb(231, 226, 171);
+    color: white;
+}
+
+/* ------------ Hero-------------------*/
+.hero {
+    height: 60vh;
+    background: url('../Images/samplepic1.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* ---------Destinations--------*/
+.places {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;      
+    object-fit: cover; 
+    border-radius: 10%; 
+}
+
+/* -----footer------ */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgb(231, 226, 171);
+    color: black;
+}
+
+
+/* ------------------Responsive---------------------- */
+@media (max-width: 1024px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        height: 40vh;
+    }
+}
